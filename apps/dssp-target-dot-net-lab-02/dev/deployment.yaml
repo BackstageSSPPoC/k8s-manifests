@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: dssp-target-dot-net-lab-02
-          image: chaitanyapandeygspann/dssp-target-dot-net-lab-02:1.0.1
+          image: chaitanyapandeygspann/dssp-target-dot-net-lab-02:1.0.2
           ports:
             - containerPort: 8080
           env:
